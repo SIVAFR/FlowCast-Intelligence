@@ -1,0 +1,60 @@
+﻿# Python
+.venv/
+.venv_clean/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Generated training logs
+catboost_info/
+
+# Local backups and archives
+_backup/
+archive/
+
+# Model outputs and generated artifacts
+outputs/
+*.joblib
+*.keras
+*.h5
+*.cbm
+*.pkl
+
+# Generated datasets
+data/external/
+data/interim/
+data/processed/
+data/model_ready/
+
+# Quarantine backups only
+data/quarantine/*backup*
+
+# Local environment files
+.env
+.env.*
+!.env.example
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Packaged model artifacts
+FlowCast_model_artifacts_*.zip
+
+# Local logs and upload test data
+logs/
+flowcast_upload_test.csv
+
+inventory.txt
+
+data/
+
+FlowCast_PRD.docx
+
+# Local backup files
+*.confidence_backup
+
+# Local backup files
+*.confidence_backup
